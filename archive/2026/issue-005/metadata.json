@@ -1,0 +1,31 @@
+{
+  "issue_number": 5,
+  "issue_date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "job_count": 17,
+  "student_recent_graduate_count": 10,
+  "experienced_professional_count": 7,
+  "still_open_repeat_count": 0,
+  "global_example_count": 2,
+  "sectors": {
+    "Local Government": 8,
+    "New Jersey State Government": 2,
+    "Nonprofit / Philanthropy": 5,
+    "Federal Government": 1,
+    "Higher Education": 1
+  },
+  "status": "published",
+  "files": {
+    "2026-12-03_issue05.md": {
+      "sha256": "4ccb89352cf36ecbc77182864fde60f988f149223b59d3381bb869fd5867370a"
+    },
+    "2026-12-03_issue05.html": {
+      "sha256": "e296efabb13cd197b5ce528190e157ae70b207241b7012294b6aeb0b07d7f09d"
+    },
+    "2026-12-03_issue05.txt": {
+      "sha256": "7aad4f17248ac21e58bbb6785608c5591f858abba871a16697ea8b838d384f5e"
+    }
+  },
+  "corrections": [],
+  "approved_at": "2026-12-03T21:28:37"
+}
