@@ -1,0 +1,25 @@
+{
+  "issue_number": 6,
+  "issue_date": "2026-12-17",
+  "publication_date": "2026-12-17",
+  "job_count": 17,
+  "student_recent_graduate_count": 10,
+  "experienced_professional_count": 6,
+  "still_open_repeat_count": 1,
+  "global_example_count": 3,
+  "sectors": {},
+  "status": "published",
+  "files": {
+    "2026-12-17_issue06.md": {
+      "sha256": "d6e4d97f728ffcb4bf142173fd9a96a5f578a9c86897f4765bab714e46037e76"
+    },
+    "2026-12-17_issue06.html": {
+      "sha256": "e85fc79de98a3337edcb429301f7627baf5d9e40d9740474716977dec37efe3b"
+    },
+    "2026-12-17_issue06.txt": {
+      "sha256": "86540714eebc662d20c24b150abded25c52c5da051a99586890283aeaf6d83d6"
+    }
+  },
+  "corrections": [],
+  "approved_at": "2026-12-17T16:19:23"
+}

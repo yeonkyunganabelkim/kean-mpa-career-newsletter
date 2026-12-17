@@ -8,6 +8,7 @@ Each issue highlights openings in New Jersey government, nonprofits, and higher 
 
 ### 2026
 
+- [Issue #6 — December 17, 2026](archive/2026/issue-006/2026-12-17_issue06.md)
 - [Issue #5 — December 3, 2026](archive/2026/issue-005/2026-12-03_issue05.md)
 - [Issue #4 — November 17, 2026](archive/2026/issue-004/2026-11-17_issue04.md)
 - [Issue #3 — November 5, 2026](archive/2026/issue-003/2026-11-05_issue03.md)
